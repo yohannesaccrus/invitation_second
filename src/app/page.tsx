@@ -21,9 +21,9 @@ function InvitationContent() {
   return (
     <>
       {/* Global Background Image Placeholder */}
-      <div className="fixed inset-0 z-[-1] bg-black">
+      {/* <div className="fixed inset-0 z-[-1] bg-black">
         <div className="absolute inset-0 bg-neutral-900/30" />
-      </div>
+      </div> */}
 
       {/* Full Page Cover */}
       <div 
@@ -31,7 +31,6 @@ function InvitationContent() {
           isCoverOpen ? "translate-y-0" : "-translate-y-full"
         }`}
       >
-        {/* Placeholder for bg.jpg */}
         <div className="absolute inset-0 bg-neutral-800" />
         <div className="absolute inset-0 bg-neutral-900/60 backdrop-blur-sm" />
         
