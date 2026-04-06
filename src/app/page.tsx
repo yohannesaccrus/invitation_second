@@ -172,7 +172,7 @@ function InvitationContent() {
 
 export default function Home() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-black" />}>
+    <Suspense fallback={<div className="min-h-screen bg-red" />}>
       <InvitationContent />
     </Suspense>
   );
